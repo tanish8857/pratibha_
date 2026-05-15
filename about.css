@@ -1,0 +1,322 @@
+
+/* ================= ABOUT SECTION ================= */
+/* ================= ABOUT BANNER CAROUSEL ================= */
+/* ================= ABOUT SECTION ================= */
+
+.about-section{
+    width:100%;
+    padding:90px 0;
+    background:#f9f9f9;
+}
+
+/* COMMON CONTAINER */
+
+.about-container{
+    width:90%;
+    margin:auto;
+}
+
+/* ================= ABOUT BANNER ================= */
+
+.about-banner{
+    position:relative;
+    width:100%;
+    height:420px;
+    overflow:hidden;
+    border-radius:14px;
+    -webkit-border-radius:14px;
+    -moz-border-radius:14px;
+    -ms-border-radius:14px;
+    -o-border-radius:14px;
+}
+
+/* SLIDES */
+
+.about-slide{
+    position:absolute;
+    inset:0;
+    opacity:0;
+    transition:opacity 1s ease-in-out;
+}
+
+.about-slide.active{
+    opacity:1;
+    z-index:1;
+}
+
+.about-slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transform:scale(1);
+    transition:transform 6s ease;
+}
+
+.about-slide.active img{
+    transform:scale(1.08);
+}
+
+/* OVERLAY */
+
+.about-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.35);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:5;
+}
+
+/* BIG TEXT */
+
+.about-overlay h1{
+    font-size:110px;
+    font-weight:800;
+    color:white;
+    letter-spacing:3px;
+}
+
+/* BUTTONS */
+
+.about-btn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:50%;
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(8px);
+    color:white;
+    cursor:pointer;
+    z-index:10;
+    transition:0.4s;
+    font-size:14px;
+}
+
+.about-btn:hover{
+    background:#009966;
+}
+
+.prev-about{
+    left:20px;
+}
+
+.next-about{
+    right:20px;
+}
+
+/* ================= ABOUT CONTENT ================= */
+
+.about-content{
+    margin-top:60px;
+}
+
+.mini-title{
+    color:#009966;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.about-content h2{
+    font-size:65px;
+    line-height:1.2;
+    color:#008066;
+    max-width:900px;
+    font-weight:700;
+}
+
+.about-grid{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:start;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:991px){
+
+    .about-container{
+        width:92%;
+    }
+
+    .about-overlay h1{
+        font-size:60px;
+    }
+
+    .about-content h2{
+        font-size:42px;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .about-banner{
+        height:300px;
+    }
+
+    .about-overlay h1{
+        font-size:42px;
+    }
+
+    .about-content h2{
+        font-size:34px;
+    }
+
+}
+
+/* SCROLL BUTTON */
+
+.scroll-btn{
+    position:absolute;
+    right:30px;
+    bottom:30px;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    border:2px solid white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:24px;
+    text-decoration:none;
+    transition:0.4s;
+    backdrop-filter:blur(10px);
+}
+
+.scroll-btn:hover{
+    background:#009966;
+    border-color:#009966;
+}
+
+/* ================= CONTENT ================= */
+
+.about-content{
+    margin-top:50px;
+}
+
+.mini-title{
+    color:#009966;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+/* MAIN TITLE */
+
+.about-content h2{
+    font-size:65px;
+    line-height:1.2;
+    color:#008066;
+    max-width:900px;
+    font-weight:700;
+}
+
+/* GRID */
+
+.about-grid{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:start;
+}
+
+/* ================= STATS ================= */
+
+.about-stats{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.stat-card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    transition:0.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.stat-card:hover{
+    transform:translateY(-8px);
+}
+
+.stat-card h3{
+    font-size:42px;
+    color:#111;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#666;
+    font-size:15px;
+}
+
+/* ================= RIGHT TEXT ================= */
+
+.about-text h3{
+    font-size:42px;
+    line-height:1.3;
+    color:#444;
+    font-weight:500;
+}
+
+.about-text p{
+    margin-top:30px;
+    color:#666;
+    line-height:2;
+    font-size:17px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:991px){
+
+    .about-banner{
+        height:300px;
+    }
+
+    .about-overlay h1{
+        font-size:60px;
+        text-align:center;
+    }
+
+    .about-content h2{
+        font-size:42px;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-text h3{
+        font-size:30px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .about-overlay h1{
+        font-size:42px;
+    }
+
+    .about-content h2{
+        font-size:34px;
+    }
+
+    .about-stats{
+        grid-template-columns:1fr;
+    }
+
+}
